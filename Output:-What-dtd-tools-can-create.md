@@ -51,3 +51,4 @@ When performing a full build dtd-tools will create:
     * Virtualbox
     * Transmission Deamon
     * zsync
+* Installs Clonezilla Live in a separate partition for USB disk creation.
