@@ -1,0 +1,39 @@
+When performing a full build dtd-tools will create:
+
+### DTD-Server.iso
+* Based on Ubuntu Server 14.04.
+* Slimmed down but with updates.
+* Manual and (semi) automated install.
+* Installs Apache, Mysql, PHP, Drush
+* Installs a main Drupal welcome
+* Installs Drupal sites for all training tracks
+* Native Access: OpenSSHd
+* Web Access: Gate-One, PHPFilemanX.
+
+### DTD-Desktop.iso
+* Based on Xubuntu Desktop 14.04
+* Includes all of the server features.
+* Works as a LiveCD environment (no local install required).
+* Includes Firefox, Atom.
+
+### DTD-Vagrant
+* A Vagrant version of the server environment.
+* Based on the default vagrant Ubuntu Server instances.
+
+### DTD-Vm
+* Virtual Machine templates for Virtualbox and Vmware.
+* Auto installs from DTD-Desktop.iso or DTD-Server.iso
+
+### DTD-Stick
+* Includes all of the above.
+* Bootable from physical machines.
+* Archived training sites for use in XAMPP, Cloud or existing environment.
+* Documentation: Quick start, FAQ, Step by step, troubleshooting.
+* Installers for various open source tools:
+    * Virtualbox (Mac, Win)
+    * XAMPP (Mac, Win)
+    * Putty+WinSCP (Win)
+    * Portable Firefox. (Win)
+    * Vagrant (Win, Mac)
+    * Atom Editor (Win, Mac)
+* Some sample media.
