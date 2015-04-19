@@ -24,6 +24,10 @@ When performing a full build dtd-tools will create:
 * A Vagrant version of the server environment.
 * Based on the default vagrant Ubuntu Server instances.
 
+### DTD-UniServerZ
+* A modified install of the UniserverZ
+* Includes all tracks.
+
 ### DTD-Stick
 * Includes all of the above.
 * Bootable from physical machines.
@@ -31,7 +35,6 @@ When performing a full build dtd-tools will create:
 * Documentation: Quick start, FAQ, Step by step, troubleshooting.
 * Installers for various open source tools:
     * Virtualbox (Mac, Win)
-    * XAMPP (Mac, Win)
     * Putty+WinSCP (Win)
     * Portable Firefox. (Win)
     * Vagrant (Win, Mac)
