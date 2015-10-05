@@ -7,13 +7,14 @@ We want to support 3 Major OS'es:
  - Apple Mac OS X  &reg; (all Intel builds)
  - Ubuntu &reg; GNU/Linux [12.04 LTS, 14.04 LTS, 15.04]
 
-Note: In practice any virtual machine environment capable of running a Linux guest with 512MB Ram and 2.5 GB storage is will work fine.
+Note: In practice any virtual machine environment capable of running a Linux guest with 512MB Ram and 2.5 GB storage is will work fine. Of course you can also bring your own *AMP stack.
 
 Based on last years turn up we expect most students to be using a Microsoft &reg; system,  
 we have build 3 releases for these system.
 + A Windows &reg; self extracting package with [UniserverZ](http://www.uniformserver.com/) in it.
 + A Linux Live ISO, Capable of running as a live CD and as a Installer platform.  
-  With Virtual Machine add-ons so it can also run smoothly in a VM.  
+  With Virtual Machine add-ons so it can also run smoothly in a VM.
++ A stand alone archive of the Drupal sites used during the training. To be imported into any PHP/MySQL based webserver environment. 
 
 We there for have 4 Operation modes: 
  - Direct in the Windows &reg; environment.
