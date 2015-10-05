@@ -6,7 +6,7 @@ We want to support 3 Major OS'es:
  - Microsoft Windows  &reg; [Vista,7,8,10]
  - Apple Mac OS X  &reg; (all Intel builds)
  - Ubuntu &reg; GNU/Linux [12.04 LTS, 14.04 LTS, 15.04]
-(In practice any virtual machine environment capable of running a Linux guest with 512MB Ram and 2.5 GB storage is will work fine.)
+In practice any virtual machine environment capable of running a Linux guest with 512MB Ram and 2.5 GB storage is will work fine.
 
 Based on last years turn up we expect most students to be using a Microsoft &reg; system,  
 we have build 3 releases for these system.
