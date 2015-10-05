@@ -4,7 +4,7 @@ The __*DTD-tech*__ team wants to support as much of the common (student) hardwar
 
 We want to support 3 Major OS'es:
  - Microsoft Windows  &reg; [Vista,7,8,10]
- - Apple Mac OS X  &reg; (all Intel builds)
+ - Apple Mac OS X  &reg;
  - Ubuntu &reg; GNU/Linux [12.04 LTS, 14.04 LTS, 15.04]
 
 Note: In practice any virtual machine environment capable of running a Linux guest with 512MB Ram and 2.5 GB storage is will work fine. Of course you can also bring your own *AMP stack.
