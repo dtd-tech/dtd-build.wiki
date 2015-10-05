@@ -2,7 +2,7 @@
 
 The __*DTD-tech*__ team wants to support as much of the common (student) hardware as possible, however there are some technical challenges that require us to impose some limits.
 
-We have Want to support 3 Major OS'es:
+We want to support 3 Major OS'es:
  - Apple Mac OS X  &reg; (all Intel builds)
  - Microsoft Windows  &reg; [Vista,7,8,10]
  - Ubuntu &reg; GNU/Linux [12.04 LTS, 14.04 LTS, 15.04]
