@@ -2,7 +2,7 @@ Welcome to the dtd-tools wiki!
 
 Drupal Traning Day Tools
 
-Tools to support the Durpal Training Day training environment.
+Tools to support the Drupal Training Day training environment.
 
 Aims for provide:
 
